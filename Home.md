@@ -1,0 +1,1 @@
+Welcome to the website-blocker-chrome-extension wiki!
