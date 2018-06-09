@@ -1,0 +1,1 @@
+https://github.com/tetsuwo/website-blocker-chrome.ext.wiki.git
